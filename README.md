@@ -1,5 +1,7 @@
 # Widerstand als Netzmaß – wann sagt er mehr als die zwei Grade?
 
+**[→ Demo live ausprobieren](https://sebastianhanisch-widerstandsdistanz-demo.streamlit.app/)**
+
 Konzept-Demo der Reihe „Irrfahrten auf Netzen“ (Streamlit, Teil des Portfolios von Sebastian Hanisch).
 
 Die Demo „Pendelzeit“ zeigt, dass ein Anhang abseits der Strecke die Pendelzeit verlängert und den **effektiven Widerstand R** unverändert lässt, prüft aber nicht, was R über zwei Orte vorhersagt. Diese Demo stellt R bei zufälligem **Kantenausfall** gegen kürzeste Distanz, **min cut** und die zwei Endgrade (die **Isolationsnäherung** kennt zusätzlich die Ausfallrate und ob die zwei Orte benachbart sind) und zeigt, auf welchen Netzen R Nichtnachbarn kaum anders ordnet als die Grade.
